@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "434393940858",
+    "project_id": "mystora-2d161",
+    "storage_bucket": "mystora-2d161.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434393940858:android:d5f9f2d75acf9e10f4ccc3",
+        "android_client_info": {
+          "package_name": "com.app.name"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "434393940858-9ki4btvu6gtsm5nk0pgatk2cq8cu9a2g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3ifj57cLZHwFmUt41meY-dlfWb8zK5MU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "434393940858-9ki4btvu6gtsm5nk0pgatk2cq8cu9a2g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

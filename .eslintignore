@@ -1,0 +1,4 @@
+node_modules/
+src/node_modules.stale/
+src copy/
+mystora-backend/
